@@ -1,0 +1,21 @@
+{
+    "name": "Ruído Game",
+    "short_name": "Ruido",
+    "start_url": "/index.html#home",
+    "display": "standalone",
+    "background_color": "#388dd9",
+    "theme_color": "#012f5f",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "assets/icons/ruido-logo.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "assets/icons/ruido-logo.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
